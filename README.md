@@ -9,8 +9,10 @@ I enjoy building complete applications, REST APIs and low-level projects that re
 - **Bac+3 — Diplôme des études supérieures en Génie Informatique**  
   **Sup'ISI — Institut Supérieur de Génie Informatique**, Tétouan, Morocco
 
-- **1337 Med — 42 Network**  
-  Tétouan, Morocco · project-based and peer-to-peer software engineering curriculum · part of the 1337 / UM6P ecosystem
+- **Bachelor européen en Développement Informatique — FEDE**  
+
+- **1337 Med — 42 Network / UM6P**  
+  Tétouan, Morocco · project-based and peer-to-peer software engineering curriculum
 
 ## Tech Stack
 
@@ -28,14 +30,16 @@ I enjoy building complete applications, REST APIs and low-level projects that re
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000000)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 
-**Systems & Databases**
+**Systems, Infrastructure & Databases**
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=000000)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 ## Featured Projects
 
@@ -62,6 +66,30 @@ HTTP server written in **C++98** as a collaborative 42 project.
 - multiple clients and server blocks
 - timeout and resource management
 
+### [Inception](https://github.com/ELamraniG/42-1337-inception)
+System-administration and containerization project from the **42 / 1337 curriculum**, built with Docker and Docker Compose.
+
+The project creates a complete multi-container infrastructure from custom Dockerfiles rather than relying on ready-made application images.
+
+- **NGINX** as the only HTTPS entry point
+- **TLS** configuration for secure access
+- **WordPress + PHP-FPM** application container
+- **MariaDB** database with initialization scripts
+- custom **Docker bridge network** for isolated service communication
+- persistent WordPress and MariaDB data using Docker volumes
+- environment-based configuration and restart policies
+- Makefile commands for building, starting, stopping, logging and resetting the infrastructure
+
+Bonus services include:
+
+- **Redis** for WordPress caching
+- **Adminer** for database administration
+- **FTP** access to the WordPress volume
+- **Glances** monitoring dashboard
+- an additional static website in its own container
+
+This project gave me practical experience with container networking, Linux services, reverse proxy configuration, persistent storage, service dependencies and infrastructure debugging.
+
 ### [MiniShell](https://github.com/ELamraniG/MiniShell)
 Unix shell written in **C** as a collaborative 42 project.
 
@@ -73,15 +101,31 @@ Unix shell written in **C** as a collaborative 42 project.
 - built-in commands
 - bonus support for `&&`, `||` and parentheses
 
-### [Little Lemon API](https://github.com/ELamraniG/Little-Lemon-META-API-PROJECT)
-Restaurant REST API built with **Django REST Framework**.
+### [OpticManager](https://github.com/ELamraniG/OpticManager-CRUD-APP-IN-PHP)
+Web application for managing an optical office, built with **PHP, MySQL and Bootstrap**.
 
-- token authentication
-- customer, manager and delivery-crew roles
-- menu management
-- cart and ordering system
-- filtering, ordering and pagination
-- permission-based API access
+- clients and patients management
+- products, categories and suppliers
+- orders and sales
+- consultations and prescriptions
+- appointments
+- stock management
+- users and access management
+- dashboard, statistics and global search
+- notifications and stock alerts
+
+This project helped me practice CRUD operations, relational database design, form handling and organizing a larger PHP application into multiple business modules.
+
+### [Philosophers](https://github.com/ELamraniG/philosophers)
+Concurrency project from the **42 / 1337 curriculum**, written in C.
+
+- POSIX threads
+- mutex synchronization
+- death and timing monitoring
+- race-condition prevention
+- process-based bonus version
+- semaphores
+- resource cleanup
 
 ### [42 / 1337 C++ Modules](https://github.com/ELamraniG/42-1337-CPP)
 CPP00 to CPP09, covering the progression from C++ basics to:
@@ -93,15 +137,19 @@ CPP00 to CPP09, covering the progression from C++ basics to:
 - STL containers and algorithms
 - Bitcoin Exchange, RPN and PmergeMe
 
-### [Inception](https://github.com/ELamraniG/42-1337-inception)
-Containerized infrastructure project from the 42 curriculum using **Docker** and service isolation.
+### [cub3d](https://github.com/ELamraniG/cub3d)
+Raycasting project inspired by early 3D games, developed as part of the 42 curriculum.
+
+- raycasting and wall rendering
+- map parsing
+- player movement and camera rotation
+- textures and minimap
+- graphics programming and game-loop logic
 
 ## Other Projects
 
-- [Philosophers](https://github.com/ELamraniG/philosophers) — concurrency with threads, mutexes, processes and semaphores
-- [OpticManager](https://github.com/ELamraniG/OpticManager-CRUD-APP-IN-PHP) — PHP / MySQL optical-office management application
+- [Little Lemon API](https://github.com/ELamraniG/Little-Lemon-META-API-PROJECT) — REST API built with Django REST Framework
 - [AssoManager](https://github.com/ELamraniG/ASSOMANAGER-VB.NET-CRUD-APPLICATION) — VB.NET / Microsoft Access association-management desktop application
-- [cub3d](https://github.com/ELamraniG/cub3d) — raycasting project inspired by early 3D games
 
 ## Currently Focused On
 
@@ -110,6 +158,7 @@ Containerized infrastructure project from the 42 curriculum using **Docker** and
 - Spring Security and JWT
 - PostgreSQL / relational databases
 - React
+- Docker and backend infrastructure
 - backend architecture
 - building complete full-stack applications
 
