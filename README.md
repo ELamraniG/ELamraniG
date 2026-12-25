@@ -43,6 +43,15 @@ I enjoy building complete applications, REST APIs and low-level projects that re
 
 ## Featured Projects
 
+### [Vigil](https://github.com/ELamraniG/vigil)
+Self-hosted observability platform built by a team of five for **ft_transcendence at 1337**. I developed the [backend API](https://github.com/ELamraniG/vigil/tree/develop/services/api) with **Java 21, Spring Boot, PostgreSQL and ClickHouse**.
+
+- Built an alerting engine that evaluates thresholds and detects when a service stops sending telemetry.
+- Streamed live logs, metrics and traces over Server-Sent Events and delivered alerts over WebSockets.
+- Implemented JWT authentication, refresh token rotation, session management and rate limiting.
+- Integrated our local AI service for incident analysis and follow-up questions.
+- Sent alerts and analysis to Discord through webhooks.
+
 ### [SyndiCare](https://github.com/ELamraniG/syndicare)
 Full-stack property-management application built with **Spring Boot + React**.
 
